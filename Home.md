@@ -7,7 +7,9 @@ All db scripts should be checked into the Gradebook\GradeBook\DbUpRunner\Scripts
 SprintNumber_SprintScriptCount_BriefDescription 
 e.g. 
 0_000_ADDING_FIRST_TABLE
+
 0_001_ADDING_SECOND_TABLE
+
 1_000_ADDING_ANOTHER_TABLE_FOR_SPRINT_ONE
 
 Don't forget to check your script name prior to checking into the repo!
