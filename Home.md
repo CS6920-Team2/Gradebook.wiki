@@ -4,7 +4,8 @@
 We're using DbUp as our db migration script manager.  It's built into a console app so that we have the flexibility of running it independent of the solution if needed.  The only requirement is that the default database is located at localDomain\MSSQLSERVER
 
 All db scripts should be checked into the Gradebook\GradeBook\DbUpRunner\Scripts folder with the following naming scheme.
-SprintNumber_SprintScriptCount_BriefDescription e.g. 
+SprintNumber_SprintScriptCount_BriefDescription 
+e.g. 
 0_000_ADDING_FIRST_TABLE
 0_001_ADDING_SECOND_TABLE
 1_000_ADDING_ANOTHER_TABLE_FOR_SPRINT_ONE
