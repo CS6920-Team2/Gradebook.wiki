@@ -1,4 +1,4 @@
-## Goal for Iteration 1 -- https://github.com/CS6920-Team2/Gradebook/issues
+## Goal for Iteration 1
 
 This app will implement issues 2, 3, and 4. Actual retrieve of class information (issue 4) will be dubbed out for this iteration. 
 
