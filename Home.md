@@ -1,3 +1,5 @@
+![Gradebook](https://goo.gl/ddFHQs)
+
 **Navigation Shortcuts** --
 [Issue Tracker](https://github.com/CS6920-Team2/Gradebook/issues) -- 
 [Agile Board](https://github.com/CS6920-Team2/Gradebook/projects/1)
