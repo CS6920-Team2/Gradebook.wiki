@@ -2,6 +2,7 @@
 [Issue Tracker](https://github.com/CS6920-Team2/Gradebook/issues) -- 
 [Agile Board](https://github.com/CS6920-Team2/Gradebook/projects/1)
 
+[Elevator Pitch](https://youtu.be/Aq4j6N__vTU)
 ***
 
 
