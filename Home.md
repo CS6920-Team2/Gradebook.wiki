@@ -22,12 +22,10 @@ Our goal throughout this project is to supply educational professionals with a b
 * Assignment views which allow teachers to view all the assignments in a class, alter them, and delete them if necessary. 
 * An interactive gradebook that links each assignment grade to the student who earned it. All grades will be easy to modify and update as the teacher sees fit.
 * Reports that will pull certain populations of students, making analysis of the student population more efficient. Specific reports we plan to include are failure, honor roll, and progress reports.
+ 
+**System Architecture**: Desktop application - Microsoft .NET (C#), SQL 
 
 # Vision Statement
  
 Our goal throughout this project is to supply educational professionals with a better way to track their student progress and analyze student attainment more efficiently.
-
- 
-**System Architecture**: Desktop application - Microsoft .NET (C#), SQL 
-
 
