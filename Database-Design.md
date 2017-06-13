@@ -1,1 +1,2 @@
-![Database design](https://lh6.googleusercontent.com/cDJ-Boc8DAfmsfP3yFY8L-Q8DotGxnWZ6E1Ptm8oFiOdUmpc_oQLZsJh7jpVS4C8W_hUkgyD3IMudFg=w1680-h871-rw)
+# **Database Design as of 06/13/2017**
+![Database Design as of 06/13/2017](http://imgur.com/a/cFlfv)
