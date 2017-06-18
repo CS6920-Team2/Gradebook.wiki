@@ -1,1 +1,1 @@
-User story epics... will be implemented in this sprint.
+This app will implement issues finishing 4 (removed dubbed out methods) as well as issues 5, 6, 7, 8, 9, 10, 14, 15. This means that we are focusing on the teacher's ability to view and edit the weight of the classes they are teaching, allowing admin to add/remove a class from a teacher's schedule (with weights), and allowing assignments to be added/edited/deleted.
