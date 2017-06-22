@@ -17,8 +17,8 @@ Don't forget to check your script name prior to checking into the repo!
 ### Dapper(https://github.com/StackExchange/Dapper)
 We're using Dapper as our ORM to interact with the db.  This should only be used within data layer components/services.
 
-### MS SQL Server
-We're using Microsoft SQL Server for our db environment
+### SQLite
+We're using SQLite for our db environment
 
 ### Visual Studio 2017
 We're using Visual Studio 2017 as our IDE
