@@ -1,1 +1,1 @@
-Put link to release here
+[Release for Sprint 1 (.zip)](https://github.com/CS6920-Team2/Gradebook/releases/download/Sprint_1_Complete/Gradebook_1.1.zip)
