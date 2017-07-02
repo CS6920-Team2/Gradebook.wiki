@@ -6,7 +6,7 @@
 
 ## Individual Assignments: 
 
-Jake owns the Class View page for both teacher and admin. Begin working on Reports page if time allows.
+Jake owns the Class View page for both teacher and admin. 
 * Issue 4: As a teacher I can view my classes
 * Issue 5: As a teacher, I can select a particular class from the ones I teach.
 * Issue 6: As a teacher I want to see how the grades in my class are weighted. 
