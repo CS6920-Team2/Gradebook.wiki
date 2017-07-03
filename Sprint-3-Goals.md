@@ -17,5 +17,5 @@ Note: We pushed ahead in sprint 2 to allow us more time to work on our technical
 * Issue #23: Teacher is able to update any grades in the grade book. 
 * Issue #12: Teacher wants to select kids who are missing work for a particular class.
 
-**Phillip:**
+**Phillip:**  (This query will take a lot of time to develop)
 * Issue #11: Teacher is able to pull a current report on student grades. 
