@@ -1,13 +1,22 @@
 Below are a list of all default users.  The default password is 'password' and all users require a password reset on initial login.
-* amy.stewart (Student)
+
+## Students
+
+* amy.stewart 
 * brett.jackson
 * marcus.patterson
 * tammy.mann
 * richard.barnes
 * mercedes.clarkson
-* bob.monroe (Teacher)
+
+## Teachers
+
+* bob.monroe 
 * jason.franks
 * lauren.hill
 * peggy.walcott
-* shawn.carter (Admin)
+
+## Admin
+
+* shawn.carter 
 * porsha.gates
