@@ -4,12 +4,13 @@ Note: We pushed ahead in sprint 2 to allow us more time to work on our technical
 * Finish all issues below. 
 * Make sure the application is well tested before final submission.
 
-
 ## Individual Goals
 
 **Jake:** 
-* Issue #26: Teacher is able to pull up the reports view.
+* Issue #26: Teacher can pull up the reports view.
 * Issue #13: Teacher wants to select any kids who are currently failing.
+* Issue #27: Admin can view the student registration form.
+* Issue #28: Admin can register/unregister students in a class.
 
 
 **Kevin:**
